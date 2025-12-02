@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family:GrandSlang Roman, GrandSlang Roman Placeholder, sans-serif;
+}
